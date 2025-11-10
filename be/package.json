@@ -1,0 +1,39 @@
+{
+  "name": "parking_control_be",
+  "version": "1.0.0",
+  "description": "Sistema de Control de Estacionamiento -Backend",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js",
+    "test": "jest --coverage --verbose",
+    "test:watch": "jest --watch",
+    "test:unit": "jest --testPathPattern=tests/unit",
+    "test:integration": "jest --testPathPattern=tests/integration --runInBand",
+    "db:migrate": "psql $DATABASE_URL -f database/migrations/001_initial_schema.sql",
+    "db:seed": "psql $DATABASE_URL -f database/seeds/initial_data.sql",
+    "db:reset": "npm run db:migrate && npm run db:seed"
+  },
+  "keywords": [],
+  "author": "AlexVila0204",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "express-validator": "^7.3.0",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "morgan": "^1.10.1",
+    "pg": "^8.16.3"
+  },
+  "devDependencies": {
+    "eslint": "^9.39.1",
+    "jest": "^30.2.0",
+    "nodemon": "^3.1.10",
+    "prettier": "^3.6.2",
+    "supertest": "^7.1.4"
+  }
+}
