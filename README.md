@@ -53,7 +53,7 @@ El servidor estará disponible en `http://localhost:5000`
 
 ## 📚 Documentación
 
-- [Backend API](./backend/README.md)
+- [Backend API](./be/README.md)
 - [Frontend](./frontend/README.md) 
 
 ##  Testing

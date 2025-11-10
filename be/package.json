@@ -10,9 +10,11 @@
     "test:watch": "jest --watch",
     "test:unit": "jest --testPathPattern=tests/unit",
     "test:integration": "jest --testPathPattern=tests/integration --runInBand",
-    "db:migrate": "psql $DATABASE_URL -f database/migrations/001_initial_schema.sql",
-    "db:seed": "psql $DATABASE_URL -f database/seeds/initial_data.sql",
-    "db:reset": "npm run db:migrate && npm run db:seed"
+    "db:migrate": "psql -U postgres -d parking_controldb -f database/migrations/001_initial_schema.sql",
+    "db:seed": "psql -U postgres -d parking_controldb -f database/seeds/initial_data.sql",
+    "db:reset": "npm run db:migrate && npm run db:seed",
+    "check": "node scripts/check-setup.js",
+    "hash": "node scripts/generate-password-hash.js"
   },
   "keywords": [],
   "author": "AlexVila0204",

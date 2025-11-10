@@ -1,20 +1,22 @@
-export const testEnvironment = 'node';
-export const coverageDirectory = 'coverage';
-export const collectCoverageFrom = [
+module.exports = {
+  testEnvironment: 'node',
+  coverageDirectory: 'coverage',
+  collectCoverageFrom: [
     'src/**/*.js',
     '!src/app.js',
     '!src/config/*.js',
     '!src/tests/**',
-];
-export const testMatch = [
+  ],
+  testMatch: [
     '**/tests/**/*.test.js',
-];
-export const coverageThreshold = {
+  ],
+  coverageThreshold: {
     global: {
-        branches: 70,
-        funtions: 70,
-        lines: 70,
-        statements: 70
+      branches: 70,
+      functions: 70,
+      lines: 70,
+      statements: 70
     }
+  },
+  testTimeout: 10000
 };
-export const testTimeout = 10000;
